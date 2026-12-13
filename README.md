@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Ahmed Abdelaal 👋
 
-<!--
-**a-abdelall/a-abdelall** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at the Faculty of Computers and Information, **Tanta University** (Class of 2028), based in Cairo, Egypt. I'm currently learning **Flutter and Dart** and building small practice projects to grow as a mobile app developer.
 
-Here are some ideas to get you started:
+- 🎓 Third-year CS student, Tanta University
+- 📱 Completed Mobile App Development training at the National Telecommunication Institute (NTI) through the Digital Egypt Youth Initiative — January 2026
+- 🌱 Currently learning: Flutter, Dart, and mobile app development fundamentals
+- 🛠️ Also familiar with: Java, C++, Python, OOP, Data Structures, and Git/GitHub
+- 🌍 Arabic (native) · English · German (A1)
+- 💼 LinkedIn: [linkedin.com/in/ahmed-abdelaal-](https://www.linkedin.com/in/ahmed-abdelaal-/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Practice Projects
+
+- [calculator_app](https://github.com/a-abdelall/calculator_app) — a simple Flutter calculator with basic operations, percentage, answer memory, and error handling.
+- [modern_login_screen](https://github.com/a-abdelall/modern_login_screen) — an e-commerce login screen UI with form validation, an animated button, and a password visibility toggle.
+
+Always learning, one project at a time.
