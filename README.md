@@ -1,9 +1,9 @@
-![Ahmed Abdelaal — Aspiring Flutter Developer](banner-burgundy.png)
+![Ahmed Abdelaal — Aspiring Flutter Developer](banner-tie.png)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ahmed-abdelaal-/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:ahmedabdelall327@email.com"><img src="https://img.shields.io/badge/Email-ahmedabdelall327%40email.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Focus-Flutter%20%26%20Dart-7A142C?style=for-the-badge&logo=flutter&logoColor=white" alt="Focus: Flutter and Dart">
+  <img src="https://img.shields.io/badge/Focus-Flutter%20%26%20Dart-9A5F73?style=for-the-badge&logo=flutter&logoColor=white" alt="Focus: Flutter and Dart">
 </p>
 
 ## 01 / ABOUT ME
