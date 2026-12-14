@@ -10,7 +10,7 @@
 
 I'm Ahmed Abdelaal, a third-year Computer Science student at the Faculty of Computers and Information, **Tanta University** (Class of 2028), based in Cairo, Egypt. I'm learning **Flutter and Dart** and building small practice projects to grow step by step as a mobile app developer.
 
-In January 2026, I completed Mobile App Development training at the National Telecommunication Institute (NTI) through the Digital Egypt Youth Initiative.
+Alongside learning Flutter, I actively follow developments in AI and use different AI models as part of my learning and development workflow — to explore solutions, understand new concepts, debug problems, and compare approaches, while verifying and understanding the output rather than relying on it blindly.
 
 ## 02 / WHAT I'M LEARNING
 
